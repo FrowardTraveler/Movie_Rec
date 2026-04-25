@@ -15,7 +15,7 @@
 - 前端技术栈：**Vue.js3**、**Tailwind CSS** 
 - 模型算法：召回（YoutubeDNN、物品相似度、用户偏好）、排序（DeepFM）、重排（类目打散、年代打散策略）、冷启动（UCB）
 - 基础设施：**Docker Compose**、**uv**
-
+![alt text](images/架构图.png)
 ## 3.项目实现
 ### 3.1 离线pipeline
 #### 3.1.1 数据处理(特征工程)
@@ -94,3 +94,5 @@
 
 
 ## 4.结果展示
+![alt text](<images/屏幕截图 2026-04-25 163323.png>)
+![alt text](<images/屏幕截图 2026-04-25 163346.png>)
